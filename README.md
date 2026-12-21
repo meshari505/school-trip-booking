@@ -12,3 +12,20 @@ School Trip Seat Booking helps students book a seat on the school trip bus, and 
 
 3. Ask your parent to give consent within 48 hours, or your booking is cancelled.
 
+## How to add a change
+
+1. Open an issue that explains the change, then create a branch from it with your name, for example tests-sara.
+
+2. Commit your change to that branch with a clear message, then open a pull request to main and fill in the template.
+
+3. Ask a reviewer to read the pull request and approve it, then merge it. Never merge your own change without a review.
+
+## Team
+
+Meshari Alhabib: Product Owner
+
+Meshari Alhabib: Software Developer
+
+Meshari Alhabib: QA Tester
+
+Meshari Alhabib: QA Engineer
