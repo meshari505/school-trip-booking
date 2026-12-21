@@ -1,9 +1,6 @@
 # School Trip Seat Booking
 
-Write one sentence here that describes your product.
+## About
 
-How to use it:
+School Trip Seat Booking helps students book a seat on the school trip bus, and keeps each booking only if a parent gives consent within 48 hours.
 
-How to add a change:
-
-Team:
