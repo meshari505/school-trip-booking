@@ -12,7 +12,8 @@ from rules import booking_status, can_book
 # can_book(booked_seats, days_before_trip)  ->  "booked", "waiting_list" or "closed"
 LIMIT_CASES = [
     (20, 10, "booked"),  # example: normal booking
-    # add TC1 and TC2 here, one per line
+    (44, 3, "booked"),  # TC1: last free seat (44 booked), on the last day booking is open
+    (45, 3, "waiting_list"),  # TC2: bus full (45 booked), so she joins the waiting list
 ]
 
 # booking_status(has_consent, hours_since_booking)  ->  "confirmed", "held" or "cancelled"
